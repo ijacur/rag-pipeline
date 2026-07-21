@@ -1,0 +1,12 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "expected_answer": "Paris",
+    "expected_context": "France is a country in Western Europe. Its capital and largest city is Paris."
+  },
+  {
+    "question": "Who wrote Hamlet?",
+    "expected_answer": "William Shakespeare",
+    "expected_context": "Hamlet is a tragedy written by William Shakespeare sometime between 1599 and 1601."
+  }
+]
